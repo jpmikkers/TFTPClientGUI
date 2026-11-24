@@ -1,6 +1,4 @@
 using Avalonia;
-using Avalonia.Controls.ApplicationLifetimes;
-using Avalonia.Dialogs;
 using System;
 namespace UIClient;
 
@@ -17,6 +15,24 @@ internal class Program
     public static AppBuilder BuildAvaloniaApp()
         => AppBuilder.Configure<App>()
             .UsePlatformDetect()
+            //.With(
+            //    new Win32PlatformOptions
+            //    {
+            //        // Enables DXGI flip-model swapchains for WinUI/DirectComposition.
+            //        UseCompositionSwapChain = true,
+            //        RenderingMode =
+            //        [
+            //            Win32RenderingMode.AngleEgl,
+            //            Win32RenderingMode.Software
+            //        ],
+            //        CompositionMode =
+            //        [
+            //            Win32CompositionMode.WinUIComposition,
+            //            Win32CompositionMode.DirectComposition,
+            //            Win32CompositionMode.RedirectionSurface
+            //        ]
+            //    }
+            //)
             .LogToTrace();
     //.UseManagedSystemDialogs()
 }
