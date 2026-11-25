@@ -43,7 +43,7 @@
             <ControlTemplate>
                 <Border Background="{TemplateBinding Background}">
                     <StackPanel Spacing="4">
-                        <Label Margin="0" Padding="0" Name="PART_HeaderLabel" Content="{TemplateBinding Header}" FontWeight="SemiBold"/>
+                        <Label Margin="2,0" Padding="0" Name="PART_HeaderLabel" Content="{TemplateBinding Header}" FontWeight="SemiBold"/>
                         <ContentPresenter
                             Padding="{TemplateBinding Padding}" 
                             Name="PART_ContentPresenter"

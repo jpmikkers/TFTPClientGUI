@@ -8,19 +8,13 @@ using System.Linq;
 
 namespace Baksteen.Avalonia.Controls.Fluent;
 
-public class LabeledContentControl : ContentControl
+public partial class LabeledContentControl : ContentControl
 {
-    public static readonly StyledProperty<string?> HeaderProperty =
-    AvaloniaProperty.Register<LabeledContentControl, string?>(nameof(Header));
+    [GeneratedStyledProperty]
+    public partial string? Header { get; set; }
 
     private Label? _headerLabel;
     private ContentPresenter? _contentPresenter;
-
-    public string? Header
-    {
-        get => GetValue(HeaderProperty);
-        set => SetValue(HeaderProperty, value);
-    }
 
     protected override void OnApplyTemplate(TemplateAppliedEventArgs e)
     {
